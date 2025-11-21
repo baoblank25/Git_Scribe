@@ -3,7 +3,6 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import {
-  GitBranch,
   Sparkles,
   Loader2,
   Terminal,
@@ -37,7 +36,7 @@ import {
 import { Input } from "@/components/ui/input";
 
 export default function Page() {
-  const [currentPage, setCurrentPage] = useState<"home" | "about">("about");
+  const [currentPage, setCurrentPage] = useState<"Demo" | "about">("about");
   const [gitLog, setGitLog] = useState("");
   const [changelog, setChangelog] = useState("");
   const [isGenerating, setIsGenerating] = useState(false);
@@ -246,13 +245,13 @@ docs(readme): update installation steps
             <div className="flex items-center gap-2 md:gap-3">
               <div className="flex gap-2">
                 <Button
-                  onClick={() => setCurrentPage("home")}
-                  variant={currentPage === "home" ? "default" : "ghost"}
+                  onClick={() => setCurrentPage("Demo")}
+                  variant={currentPage === "Demo" ? "default" : "ghost"}
                   size="sm"
                   className="gap-2 hover-lift"
                 >
                   <Home className="w-4 h-4" />
-                  <span className="hidden sm:inline">Home</span>
+                  <span className="hidden sm:inline">Demo</span>
                 </Button>
                 <Button
                   onClick={() => setCurrentPage("about")}
@@ -290,7 +289,7 @@ docs(readme): update installation steps
           </nav>
 
           {/* Hero Section for Home */}
-          {currentPage === "home" && (
+          {currentPage === "Demo" && (
             <div className="text-center mt-16 mb-12 animate-slide-up">
               <div className="inline-block mb-4 px-4 py-2 bg-blue-500/10 dark:bg-blue-500/20 rounded-full border border-blue-500/20">
                 <span className="text-sm text-blue-600 dark:text-blue-400">
