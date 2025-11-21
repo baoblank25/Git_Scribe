@@ -1,3 +1,47 @@
-﻿
+﻿# Environment variables and secrets
+.env
+.env.*
+*.env
 
+# API Keys and sensitive data
+**/*.key
+**/*.pem
+**/*.p12
+
+# Node modules
+node_modules/
 frontend/ship-note/node_modules/
+extension/node_modules/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# VS Code
+.vscode/settings.json
+.vscode/*.log
+*.vsix
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+out/
+dist/
+build/
